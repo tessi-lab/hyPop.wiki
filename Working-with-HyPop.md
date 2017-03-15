@@ -1,1 +1,0 @@
-This page explains who to integrate 
