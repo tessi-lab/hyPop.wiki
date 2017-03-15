@@ -3,12 +3,18 @@ This page explains who to integrate HyPop, version 0.2.3.0 on your project, with
 First, note that the difficulty to integrate HyPop on your library will also depend on the architecture of your application. Especially on how easy or hard it is that change the value of the parameters that you are locking for. 
 
 The sources used in this example are in the package _io.tessilab.oss.hypop.helloworld_ since the version 0.2.3.1 (not already published on maven, make a git clone to have it) 
-
+ 
 ## The Hello World class
 
 We will start with a very simple example of HyPop use (so simple that it is a little stupid). For this example we will use a parametrized "Hello World" class. The class code is :
 
-```Java 
+```ruby
+require 'redcarpet'
+markdown = Redcarpet.new("Hello World!")
+puts markdown.to_html
+```
+
+```java
 /*
  * Copyright 2017 Tessi lab.
  *
