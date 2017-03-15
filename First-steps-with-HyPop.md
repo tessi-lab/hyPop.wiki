@@ -8,11 +8,6 @@ The sources used in this example are in the package _io.tessilab.oss.hypop.hello
 
 We will start with a very simple example of HyPop use (so simple that it is a little stupid). For this example we will use a parametrized "Hello World" class. The class code is :
 
-```ruby
-require 'redcarpet'
-markdown = Redcarpet.new("Hello World!")
-puts markdown.to_html
-```
 
 ```java
 /*
