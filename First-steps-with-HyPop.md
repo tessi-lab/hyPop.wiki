@@ -1,8 +1,8 @@
-This page explains who to integrate HyPop, version 0.2.3.0 on your project, with a "Hello World" example.  
+This page explains how to integrate HyPop, version 0.2.3.0 in your project, with a "Hello World" example.  
 
-First, note that the difficulty to integrate HyPop on your library will also depend on the architecture of your application. Especially on how easy or hard it is that change the value of the parameters that you are locking for. 
+First, note that the difficulty to integrate HyPop on your library will also depends on the architecture of your application. Especially on how easy or hard it is to change the value of the parameters that you are looking for. 
 
-The sources used in this example are in the package _io.tessilab.oss.hypop.helloworld_ since the version 0.2.3.1 (not already published on maven, make a git clone to have it) 
+The sources used in this example are in the package _io.tessilab.oss.hypop.helloworld_ since the version 0.2.3.1 (not published yet on maven, make a git clone to have it).
  
 ## The Hello World class
 
@@ -70,26 +70,27 @@ public class HelloWorld {
 
 ```
 
-This class simply prints "Hello World. This is HyPop" when printHelloWorld is called, if the parameters target and source are equals to "World" and "HyPop". This values are set in the constructor, so change it during the execution will be easy. 
+This class simply prints "Hello World. This is HyPop" when printHelloWorld is called, if the parameters target and source are equals to "World" and "HyPop". This values are set in the constructor, so changing it during the execution will be easy. 
 
-The goal of this example will be to find the good combination of target and source value to print "Hello World. This is HyPop". The difficulty for HyPop will be that target and source variables could have other values, like "Fred" or "cow", producing undesired outputs like "Hello cow. This is Fred. 
+The goal of this example will be to find the good combination of target and source variables to print "Hello World. This is HyPop". The difficulty for HyPop will be that target and source variables could have other values, like "cow" or "Fred", producing undesired outputs like "Hello cow. This is Fred". 
 
-So to solve this "problem" we will learn HyPop how to : 
+Therefore, to solve this "problem", we will teach HyPop how to : 
 * Create different instances of HelloWorld class.
-* Know that he has found the correct (best) values of source and target values. 
+* Know when he has found the correct (best) values of source and target variables. 
 
 ## Using Hypop
 
-To do this two things we will need to : 
+To do this, we will need several steps: 
 * Implement the class ProcessInterface 
 * Extend the class ProcessResult
 * Create a new main
 
 ### Implementing ProcessInterface
-In this class, that I called  HellowWorldInterface we will need to implement three methods : 
-* **computeIt** : The method that will be called by HyPop to execute the goal to optimize. In this method we will indicate to HyPop how to call HellowWorld (yeah, because HyPop does not know how to execute a dummy hello world)
-* **createInputParameters** : This method is the entry point of the parameters that will be optimize. This method will be only called by HyPop one time at the beginning. Here we will indicate what are the different parameters of our problem. In this example we will have the two parameters ( the source and target) that will be considerate as nominative parameters. We also have the indicate the different values than these parameters can take. 
-* **createResult** : This method simply creates a process result from a database result. This will be useful when the execution of one thread is going to run Hello World with some parameters that have been already computed. To make it easier to implement, the best is to create a new constructor on our version of ProcessResult. 
+
+In this class, called  HellowWorldInterface, we will need to implement three methods : 
+* **computeIt** : The method that will be called by HyPop to execute the goal to optimize. In this method we will indicate to HyPop how to call HellowWorld (because HyPop does not know how to execute a dummy hello world...)
+* **createInputParameters** : This method is the entry point of the parameters that will be optimized. This method will be only called by HyPop once at the beginning. Here we will indicate what are the different parameters of our problem. In this example we will have the two parameters ( the source and target) that will be considerate as nominative parameters. We also have to indicate the different values than these parameters can take. 
+* **createResult** : This method simply creates a process result from a database result. This will be necessary when the execution of one thread is going to run Hello World with some parameters whose values have already been computed. To make it easier to implement, the best is to create a new constructor on our version of ProcessResult. 
 
 So the code can be like this : 
 
@@ -223,7 +224,7 @@ public class HelloWorldInterface implements ProcessInterface{
 
 ### Extending the class ProcessResult
 
-After the execution we need a class to contain all the informations produced during the execution (okay, here there is only the output of the hello world, but it could be more.), the parameters used, etc. This class can be used to computed dynamically the score of the execution (like in this example) or save a score already computed (in the method computeIt of the ProcessInterface, for example).  
+After the execution, we need a class to contain all the information produced during the execution (well, here we only have the output of the hello world, but there could be more...), the parameters used, etc. This class can be used to compute dynamically the score of the execution (like in this example) or save a score already computed (in the method computeIt of the ProcessInterface, for example).  
 
 ```Java
 /*
@@ -328,7 +329,7 @@ public class HelloWorldResult implements ProcessResult<Double>{
 
 ### Executing everything
 
-To execute HyPop we finally need to write a Main. For details of every part of this main, take a look on the javadoc ( https://tessi-lab.github.io/hyPop/latest/index.html ) or the architecture wiki page (coming soon!).
+To execute HyPop we finally need to write a Main. For details on every part of this main, take a look at the javadoc ( https://tessi-lab.github.io/hyPop/latest/index.html ) or the architecture wiki page (coming soon!).
 
 The main implementation is : 
 
@@ -416,7 +417,7 @@ public class HelloWorldMain {
 
 ```
 
-The output of the execution will be something like (with more or less entries depending on the number of the executions of Hello World HyPop has done) :
+The output of the execution will be something like (with more or less entries depending on the number of the executions Hello World HyPop has done) :
 
 ```
 Result ranked #5 SCORE : 0.0 PARAMETERS : your father_cow_
