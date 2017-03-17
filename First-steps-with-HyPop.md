@@ -70,7 +70,7 @@ public class HelloWorld {
 
 ```
 
-This class simply prints "Hello World. This is HyPop" when printHelloWorld is called, if the parameters target and source are equals to "World" and "HyPop". This values are set in the constructor, so changing it during the execution will be easy. 
+This class simply prints "Hello World. This is HyPop" when printHelloWorld is called, if the parameters target and source are equal to "World" and "HyPop". The values are set in the constructor, so changing them during the execution will be easy. 
 
 The goal of this example will be to find the good combination of target and source variables to print "Hello World. This is HyPop". The difficulty for HyPop will be that target and source variables could have other values, like "cow" or "Fred", producing undesired outputs like "Hello cow. This is Fred". 
 
