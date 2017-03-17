@@ -1,6 +1,6 @@
 This page explains how to integrate HyPop, version 0.2.3.0 in your project, with a "Hello World" example.  
 
-First, note that the difficulty to integrate HyPop on your library will also depends on the architecture of your application. Especially on how easy or hard it is to change the value of the parameters that you are looking for. 
+First, note that the difficulty to integrate HyPop on your library will also depend on the architecture of your application. Especially on how easy or hard it is to change the value of the parameters that you are looking for. 
 
 The sources used in this example are in the package _io.tessilab.oss.hypop.helloworld_ since the version 0.2.3.1 (not published yet on maven, make a git clone to have it).
  
