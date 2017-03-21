@@ -9,7 +9,7 @@ The sources used in this example are in the package _io.tessilab.oss.hypop.hello
 We will start with a very simple example of HyPop use (so simple that it is a little stupid). For this example we will use a parametrized "Hello World" class. The class code is :
 
 
-```
+```Java
 /*
  * Copyright 2017 Tessi lab.
  *
@@ -94,7 +94,7 @@ In this class, called  HellowWorldInterface, we will need to implement three met
 
 So the code can be like this : 
 
-```
+```Java
 /*
  * Copyright 2017 Tessi lab.
  *
@@ -333,7 +333,8 @@ To execute HyPop we finally need to write a Main. For details on every part of t
 
 The main implementation is : 
 
-``` java
+```Java
+
 /*
  * Copyright 2017 Tessi lab.
  *
