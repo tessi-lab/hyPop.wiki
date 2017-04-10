@@ -30,11 +30,11 @@ In HyPop this parameter is represented by the class _InputBooleanParameter_.
 
 ## Parameter dependence
 
-In some hyperparameter optimization problems, we must find the correct algorithm to solve the problem. And between one algorithm and other, there are different parameters. HyPop allows you to work with these problems, and create relations between the values of some parameters and another parameters. So that, depending on the value of a given parameter, some other parameters will be considered. 
+In some hyperparameter optimization problems, we must find the correct algorithm to solve the problem. And between one algorithm and another, there are different parameters. HyPop allows you to work with these problems, and create relations between the values of different parameters. So that, depending on the value of a given parameter, some other parameters will be considered. 
 
 To do this, look at the methods addRelation of _InputParameterSet_ class. 
 
 ## Filtering values
 
-It is also possible to filter some of the possible values of a parameter. This can be done with the method setExecParmasFilterConfig in the ExecutionConfig, calling the method setExecParmasFilterConfig on your implementation of the interface ExecParametersFilter. 
+It is also possible to filter some of the possible values of a parameter. This can be done by calling the method setExecParamsFilterConfig on your implementation of the interface ExecParametersFilter. 
 Some standard filters can be found in the class StandardFilters. 
